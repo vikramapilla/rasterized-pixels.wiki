@@ -2,7 +2,7 @@ Welcome to the rasterized-pixels wiki!
 
 ## Important Links
 
-GDO Document - Overleaf <- Please click here to edit the GDO document on OverLeaf
+GDO Document - [Overleaf](https://www.overleaf.com/project/5cbf7d5d8a06b97a13ee6419) <- Please click here to edit the GDO document on Overleaf
 
 * Dominik - Spielmechaniken, Controls and Interfaces, MVP (minimal viable product)
 * Martin - Design, Grafikstil, Technische Umsetzung
