@@ -2,27 +2,27 @@ Welcome to the rasterized-pixels wiki!
 
 ## Important Links
 
-GDO - Overleaf
+GDO Document - Overleaf <- Please click here to edit the GDO document on OverLeaf
 
 * Dominik - Spielmechaniken, Controls and Interfaces, MVP (minimal viable product)
 * Martin - Design, Grafikstil, Technische Umsetzung
 * Vikram - Kurzbeschreibung des Spiels, Story, Entwicklungszeitplan
 
-## 00 Contents
+## Contents
 
-1. Game Overview
-2. Development Parts
-3. 3D Models
-4. Game Mechanics
-5. Game Design
-6. Controls & Interfaces
-7. Graphics Style
-8. MVP (Minimum Viable Product)
-9. Software Setup
-10. Development Plan
-11. Game Extras
+1. [Game Overview](#1-Game-Overview)
+2. [Development Parts](#2-Development-Parts)
+3. [3D Models](#3-3D-Models)
+4. [Game Mechanics](#4-Game-Mechanics)
+5. [Game Design](#5-Game-Design)
+6. [Controls & Interfaces](#6-Controls--Interfaces)
+7. [Graphics Style](#7-Graphics-Style)
+8. [Minimum Viable Product (MVP)](#8-Minimum-Viable-Product-MVP)
+9. [Software Setup](#9-Software-Setup)
+10. [Development Plan](#10-Development-Plan)
+11. [Game Extras](#11-Game-Extras)
 
-## 01 Game Overview
+## 1 Game Overview
 
 ### Story
 You save your friend who is captured by a "Boss Enemy". As a savior of your friend, you defeat all enemies in the map to collect the key part, once you collect all the key parts from all the maps, you unlock the door of the "Boss Enemy" and defeat him to save your friend.
@@ -37,7 +37,7 @@ You save your friend who is captured by a "Boss Enemy". As a savior of your frie
 * _PickUps_: _first-aid_ for health recovery, _armor_ for extra health
 * _Levels_: each level has a unique atmosphere. Eg: Forest, House, Cave, etc.
 
-## 02 Development Parts
+## 2 Development Parts
 
 1. _Collision System_
 2. _Model Animations_
@@ -46,7 +46,7 @@ You save your friend who is captured by a "Boss Enemy". As a savior of your frie
 5. _Sound Effects_
 6. _Projectile Shooting_
 
-## 03 3D Models
+## 3 3D Models
 
 1. _Player_
 2. _Player Friend_
@@ -55,7 +55,7 @@ You save your friend who is captured by a "Boss Enemy". As a savior of your frie
 5. _Objects -> Trees, Boxes, Rocks, etc._
 6. _Enemy Leader (Optional)_
 
-## 04 Game Mechanics
+## 4 Game Mechanics
 
 1. _Moving_ (1<sup>st</sup> Priority)
 2. _Attacking_ (2<sup>nd</sup> Priority)
@@ -63,12 +63,12 @@ You save your friend who is captured by a "Boss Enemy". As a savior of your frie
 4. _Health System_ (4<sup>th</sup> Priority)
 5. _Collecting Items_ (5<sup>th</sup> Priority)
 
-## 05 Game Design
+## 5 Game Design
 
 * _Level Structure:_ different maps, different enemies
 * _Features:_ health, armor, pickups
 
-## 06 Controls & Interfaces
+## 6 Controls & Interfaces
 
 ### Game Controls
 * _Movement:_ {Up, Left, Down, Right}, {W, A, S, D}
@@ -82,17 +82,17 @@ You save your friend who is captured by a "Boss Enemy". As a savior of your frie
 * _Story Screen_
 * _Health System_
 
-## 07 Graphics Style
+## 7 Graphics Style
 
 * _Multi-color Palette_
 * _3D Pixel Model_
 
-## 08 Minimum Viable Product (MVP)
+## 8 Minimum Viable Product (MVP)
 
 * _4 Levels_
 * _Boss Enemy fight_
 
-## 09 Software Setup
+## 9 Software Setup
 
 1. MonoGame 3.6
 2. Visual Studio 2017
