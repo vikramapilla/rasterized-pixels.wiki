@@ -4,9 +4,9 @@ Welcome to the rasterized-pixels wiki!
 
 GDO - Overleaf
 
-Dominik - Spielmechaniken, Controls and Interfaces, MVP (minimal viable product)
-Martin - Design, Grafikstil, Technische Umsetzung
-Vikram - Kurzbeschreibung des Spiels, Story, Entwicklungszeitplan
+* Dominik - Spielmechaniken, Controls and Interfaces, MVP (minimal viable product)
+* Martin - Design, Grafikstil, Technische Umsetzung
+* Vikram - Kurzbeschreibung des Spiels, Story, Entwicklungszeitplan
 
 ## Contents
 
