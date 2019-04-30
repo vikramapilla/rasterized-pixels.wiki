@@ -118,3 +118,4 @@ Polishing, Lighting Adjustments, Menu Design
 2. _Enemy Leader_: defeat enemy leader at each level to get keys
 3. _Special PickUps_: double bullets, speed bullets, etc.
 4. _Atmosphere_: snowfall, fireballs, rain, etc.
+5. _Special Moves_: SpaceBar = QuickMove(zoom), Circle Bullet(Slash in Circle), etc.
